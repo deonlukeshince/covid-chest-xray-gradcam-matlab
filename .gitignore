@@ -1,0 +1,23 @@
+# MATLAB
+*.asv
+*.mex*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+
+# Secrets
+.env
+kaggle.json

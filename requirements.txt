@@ -1,0 +1,9 @@
+# Packages imported by the training notebook; Colab provides TensorFlow in its runtime.
+kagglehub
+pandas
+numpy
+scikit-learn
+opencv-python
+tensorflow
+tf2onnx
+onnx
