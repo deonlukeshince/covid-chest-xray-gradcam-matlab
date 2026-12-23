@@ -19,7 +19,22 @@ flowchart LR
 
 ## Visual Demo
 
-Dashboard validation screenshots were not present in the searched Pictures, OneDrive Pictures, or Downloads folders. The notebook has no saved plot image outputs. Two small sample scans are included in [`sample_images/`](sample_images/): `COVID-1008.png` and `Normal-1.png`.
+The screenshots below show the MATLAB dashboard before a scan is loaded, then the displayed COVID-19 and Normal example runs.
+
+| Dashboard ready state | COVID-19 case | Normal case |
+| --- | --- | --- |
+| ![MATLAB dashboard ready state before loading a scan](docs/dashboard_ready_state.png) | ![MATLAB dashboard showing the COVID-19 example case](docs/dashboard_covid_case.png) | ![MATLAB dashboard showing the Normal example case](docs/dashboard_normal_case.png) |
+
+### Dashboard Case Studies
+
+These are the values visible in the included GUI screenshots. They describe those displayed runs and are not estimates of overall test-set performance.
+
+| Screenshot | Displayed prediction | Confidence | Opacity ratio | Severity | Primary anomaly zone |
+| --- | --- | ---: | ---: | --- | --- |
+| [`dashboard_covid_case.png`](docs/dashboard_covid_case.png) | COVID-19 | 99.9% | 45.0% active area | Severe / Diffuse Involvement | Lower Left Lung Lobe (Image Right) |
+| [`dashboard_normal_case.png`](docs/dashboard_normal_case.png) | Normal | 96.7% | 9.0% active area | Moderate Regional Involvement | Upper Right Lung Lobe (Image Left) |
+
+The notebook's aggregate test-set metrics remain **not saved**; these two GUI cases do not replace them. The notebook has no saved plot image outputs. Two small sample scans are also included in [`sample_images/`](sample_images/): `COVID-1008.png` and `Normal-1.png`.
 
 ## Key Engineering Highlights
 
